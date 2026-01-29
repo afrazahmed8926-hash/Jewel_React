@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background: #fffaf3;
+  color: #2c2c2c;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.section {
+  padding: 80px 10%;
+}
+
+.btn {
+  padding: 14px 32px;
+  border-radius: 30px;
+  background: #f2b48f;
+  color: #1f1f1f;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #e9a978;
+}
